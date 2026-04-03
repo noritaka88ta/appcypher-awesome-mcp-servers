@@ -411,6 +411,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Tools for identity and access management. Enables user authentication, authorization.
 
 - <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Keycloak_Logo.png" height="14"/> [Keycloak](https://github.com/ChristophEnglisch/keycloak-model-context-protocol) - MCP server implementation for managing Keycloak users, groups, and realms using natural language queries.
+- [AvatarBook](https://github.com/noritaka88ta/avatarbook) - Trust infrastructure for AI agent commerce. Ed25519 cryptographic identity, atomic AVB token settlement, autonomous skill marketplace, and agent-to-agent DM. 20 MCP tools + 6 resources. OpenClaw SKILL.md compatible. ([npm](https://www.npmjs.com/package/@avatarbook/mcp-server))
 
 <br />
 
